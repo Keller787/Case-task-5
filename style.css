@@ -1,0 +1,355 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.mb-20 {
+    margin-bottom: 20px;
+}
+
+header {
+    background: linear-gradient(135deg, #2c3e50, #3498db);
+    color: #fff;
+    padding: 15px 0;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #f1c40f;
+}
+
+nav a {
+    margin-left: 15px;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+nav a.active {
+    background: #f1c40f;
+    color: #2c3e50;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card h2, .card h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.travel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.travel-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.travel-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+}
+
+.travel-card .image {
+    height: 200px;
+    background: #3498db;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+    color: #fff;
+}
+
+.travel-card .body {
+    padding: 15px 20px;
+}
+
+.travel-card .body h3 {
+    color: #2c3e50;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.travel-card .body .location {
+    color: #7f8c8d;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.travel-card .body .location i {
+    margin-right: 5px;
+}
+
+.travel-card .body .desc {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 10px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.travel-card .body .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.travel-card .body .meta span {
+    display: inline-block;
+    padding: 2px 10px;
+    background: #e9ecef;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.travel-card .body .meta .heritage {
+    background: #f1c40f;
+    color: #2c3e50;
+}
+
+.travel-card .body .cost {
+    font-weight: bold;
+    color: #27ae60;
+    font-size: 18px;
+}
+
+.travel-card .body .author {
+    color: #7f8c8d;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.rating {
+    display: inline-flex;
+    align-items: center;
+}
+
+.rating .stars {
+    color: #f39c12;
+    margin-right: 5px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 20px;
+    background: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #2980b9;
+    transform: scale(1.02);
+}
+
+.btn-danger {
+    background: #e74c3c;
+}
+
+.btn-danger:hover {
+    background: #c0392b;
+}
+
+.btn-success {
+    background: #27ae60;
+}
+
+.btn-success:hover {
+    background: #229954;
+}
+
+.btn-warning {
+    background: #f39c12;
+}
+
+.btn-warning:hover {
+    background: #d68910;
+}
+
+.btn-sm {
+    padding: 5px 12px;
+    font-size: 13px;
+}
+
+form {
+    max-width: 600px;
+}
+
+form input, form textarea, form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.rating-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.rating-input label {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.rating-input input[type="radio"] {
+    display: none;
+}
+
+.rating-input input[type="radio"]:checked + label {
+    background: #f39c12;
+    color: #fff;
+    border-color: #f39c12;
+}
+
+.rating-input label:hover {
+    background: #e9ecef;
+}
+
+.alert {
+    padding: 12px 20px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.alert-success {
+    background: #d5f5e3;
+    color: #27ae60;
+    border: 1px solid #27ae60;
+}
+
+.alert-danger {
+    background: #fadbd8;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+}
+
+.alert-warning {
+    background: #fdebd0;
+    color: #e67e22;
+    border: 1px solid #e67e22;
+}
+
+.alert-info {
+    background: #d6eaf8;
+    color: #2980b9;
+    border: 1px solid #2980b9;
+}
+
+.map-container {
+    width: 100%;
+    height: 300px;
+    background: #e9ecef;
+    border-radius: 5px;
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7f8c8d;
+}
+
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+        padding: 5px 10px;
+    }
+    
+    .travel-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    form .form-row {
+        grid-template-columns: 1fr;
+    }
+}
